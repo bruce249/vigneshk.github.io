@@ -19,7 +19,7 @@ function Figure({
     <figure id={id} className="my-8">
       <img src={src} alt={alt} className="mx-auto h-auto w-full bg-white" />
       <figcaption className="mt-3 text-sm text-muted">
-        <span className="font-medium text-fg">Figure {n}.</span> {caption}
+        <span className="font-medium text-fg">Figure {n}:</span> {caption}
       </figcaption>
     </figure>
   )
@@ -39,7 +39,7 @@ function PaperTable({
   return (
     <figure id={id} className="my-8">
       <figcaption className="mb-2 text-sm text-muted">
-        <span className="font-medium text-fg">Table {n}.</span> {caption}
+        <span className="font-medium text-fg">Table {n}:</span> {caption}
       </figcaption>
       <div className="overflow-x-auto">{children}</div>
     </figure>

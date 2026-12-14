@@ -1,3 +1,4 @@
+import PaperShell from '@/components/paper/PaperShell'
 import WhenLabelsOverrideEvidence from '@/components/paper/WhenLabelsOverrideEvidence'
 import type { Metadata } from 'next'
 
@@ -10,10 +11,10 @@ export const metadata: Metadata = {
 
 export default function WhenLabelsOverrideEvidencePage() {
   return (
-    <div className="column pb-8 pt-10 sm:pt-14">
+    <PaperShell>
       <main id="main">
         <WhenLabelsOverrideEvidence />
       </main>
-    </div>
+    </PaperShell>
   )
 }

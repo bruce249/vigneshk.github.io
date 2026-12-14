@@ -1,3 +1,4 @@
+import PaperShell from '@/components/paper/PaperShell'
 import ProofOfWeights from '@/components/paper/ProofOfWeights'
 import type { Metadata } from 'next'
 import 'katex/dist/katex.min.css'
@@ -11,10 +12,10 @@ export const metadata: Metadata = {
 
 export default function ProofOfWeightsPage() {
   return (
-    <div className="column pb-8 pt-10 sm:pt-14">
+    <PaperShell>
       <main id="main">
         <ProofOfWeights />
       </main>
-    </div>
+    </PaperShell>
   )
 }

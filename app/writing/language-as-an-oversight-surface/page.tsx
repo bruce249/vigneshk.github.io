@@ -1,4 +1,5 @@
 import LanguageAsAnOversightSurface from '@/components/paper/LanguageAsAnOversightSurface'
+import PaperShell from '@/components/paper/PaperShell'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -10,10 +11,10 @@ export const metadata: Metadata = {
 
 export default function LanguageAsAnOversightSurfacePage() {
   return (
-    <div className="column pb-8 pt-10 sm:pt-14">
+    <PaperShell>
       <main id="main">
         <LanguageAsAnOversightSurface />
       </main>
-    </div>
+    </PaperShell>
   )
 }

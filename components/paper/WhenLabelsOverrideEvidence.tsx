@@ -18,7 +18,7 @@ function Figure({
     <figure id={id} className="my-8">
       <img src={src} alt={alt} className="mx-auto h-auto w-full bg-white" />
       <figcaption className="mt-3 text-sm text-muted">
-        <span className="font-medium text-fg">Figure {n}.</span> {caption}
+        <span className="font-medium text-fg">Figure {n}:</span> {caption}
       </figcaption>
     </figure>
   )
@@ -38,7 +38,7 @@ function PaperTable({
   return (
     <figure id={id} className="my-8">
       <figcaption className="mb-2 text-sm text-muted">
-        <span className="font-medium text-fg">Table {n}.</span> {caption}
+        <span className="font-medium text-fg">Table {n}:</span> {caption}
       </figcaption>
       <div className="overflow-x-auto">{children}</div>
     </figure>
@@ -169,7 +169,7 @@ export default function WhenLabelsOverrideEvidence() {
             </svg>
           </div>
           <figcaption className="mt-3 text-sm text-muted">
-            <span className="font-medium text-fg">Figure 1.</span>{" "}
+            <span className="font-medium text-fg">Figure 1:</span>{" "}
             {"The two pathways into each answer [MASK] in laya. Orange: the shortcut, a direct attention edge from each [MASK] to its own label word. Blue: the evidence path, in which the question tokens read the passage and the [MASK]s read the question tokens. The guard of Section 3.4 blocks only the orange edges."}
           </figcaption>
         </figure>

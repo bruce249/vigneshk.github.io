@@ -2,7 +2,7 @@ import SiteFooter from '@/components/SiteFooter'
 import SiteNav from '@/components/SiteNav'
 import Providers from '@/components/Providers'
 import type { Metadata, Viewport } from 'next'
-import { Bodoni_Moda, Familjen_Grotesk, Source_Serif_4 } from 'next/font/google'
+import { Bodoni_Moda, Familjen_Grotesk, Noto_Sans, Source_Serif_4 } from 'next/font/google'
 import './globals.css'
 
 const sans = Familjen_Grotesk({
@@ -23,6 +23,13 @@ const display = Bodoni_Moda({
   weight: ['400', '500', '600', '700'],
   style: ['normal', 'italic'],
   variable: '--font-display',
+  display: 'swap',
+})
+
+const paper = Noto_Sans({
+  subsets: ['latin', 'latin-ext'],
+  weight: ['300', '400', '600', '700'],
+  variable: '--font-paper',
   display: 'swap',
 })
 
@@ -47,12 +54,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="en"
       data-theme="dark"
       suppressHydrationWarning
-      className={`${sans.variable} ${serif.variable} ${display.variable}`}
+      className={`${sans.variable} ${serif.variable} ${display.variable} ${paper.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[90] focus:bg-bg focus:px-3 focus:py-2"
